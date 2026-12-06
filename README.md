@@ -199,15 +199,6 @@ GHTrans/
 
 ---
 
-## 致谢
-
-- [roothide/theos](https://github.com/roothide/theos) — RootHide 构建工具链
-- [RootHide Bootstrap](https://github.com/roothide) — 越狱方案
-- [DeepSeek](https://platform.deepseek.com) — 翻译 API
-- 悬浮液态交互灵感来自作者自己的 XHSPhotoSave 项目（小红书原图保存插件）
-
----
-
 ## License
 
 MIT
