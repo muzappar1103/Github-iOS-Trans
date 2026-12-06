@@ -1,0 +1,9 @@
+Package: com.muzappar.ghtrans
+Name: GitHub Trans
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Description: GitHub 应用内一键英译中插件：单击悬浮液态球（菠萝图标），将当前页面英文（含 Release/README 网页正文）就地覆盖为简体中文；再单击恢复英文。悬浮球支持全屏拖动、边缘吸附、水滴形变、3 秒自动折叠，长按打开设置。基于 DeepSeek API（模型可选 v4-flash / chat），支持译文缓存、忽略词与忽略页面、超时重试。仅注入 com.github.stormbreaker.prod，不影响其他应用。
+Maintainer: 菠萝
+Author: 菠萝
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000) | ellekit

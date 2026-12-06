@@ -1,0 +1,8 @@
+#!/bin/bash
+# GHTrans postinst — 仅修正注入目录权限；不重启 GitHub，由安装者自行控制时机。
+D=/usr/lib/TweakInject
+chown root:wheel "$D/GHTrans.dylib" "$D/GHTrans.plist" 2>/dev/null || true
+chmod 755 "$D/GHTrans.dylib" 2>/dev/null || true
+chmod 644 "$D/GHTrans.plist" 2>/dev/null || true
+echo "[GHTrans] installed to $D (roothide)"
+exit 0
